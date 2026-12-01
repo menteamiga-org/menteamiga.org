@@ -46,7 +46,7 @@
 
     wsTitle: "The workshops",
     wsFacts: "48 workshops · 45 minutes · 2 school years",
-    wsIntro: "At the heart of Mente Amiga are 48 workshops, one a week, over two school years. Learning is progressive (each topic builds on the previous ones), active and participatory. Each workshop comes with a step-by-step guide: what to say, what to ask, which materials to use and how to look after the group. This means it can be delivered with confidence, even by someone without training in psychology.",
+    wsIntro: "At the heart of Mente Amiga are 48 workshops, one a week, over two school years. Learning is progressive, active and participatory. Each workshop comes with a step-by-step guide: what to say, what to ask, which materials to use and how to look after the group. This means it can be delivered with confidence, even by someone without training in psychology.",
     axis1Title: "¡Yo Sí Puedo! (Yes, I can!)",
     axis1Kicker: "Personal development",
     axis1Motto: "I get to know myself and learn to manage my emotions.",

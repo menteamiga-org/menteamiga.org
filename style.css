@@ -175,6 +175,12 @@ figcaption, .note, .gallery-caption { font-size: 0.875rem; color: var(--muted); 
 .card-photo { padding: 0; overflow: hidden; }
 .card-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .card-body { padding: 22px 24px 8px; }
+/* Delivery arms: same colours as the evaluation figure (T1 blue, T2 green) */
+.card-psy { border-bottom: 6px solid var(--blue-light); }
+.card-psy .card-body { background: #eaf1f9; height: 100%; }
+.card-teach { border-bottom: 6px solid #a9c9c7; }
+.card-teach .card-body { background: #e8f1f0; height: 100%; }
+.card-teach h3 { color: #24484a; }
 .topic-list { margin: 0; padding-left: 1.2em; color: var(--muted); }
 .topic-list li { margin-bottom: 4px; }
 .topic-list li::marker { color: var(--red); }
