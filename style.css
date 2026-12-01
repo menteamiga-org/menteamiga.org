@@ -191,19 +191,15 @@ figcaption, .note, .gallery-caption { font-size: 0.875rem; color: var(--muted); 
 @media (min-width: 760px) { .steps { grid-template-columns: 1fr 2fr 1fr; } }
 
 /* Workshop strands */
-.card-accent-2 { border-top-color: var(--blue-mid); }
 .axis h4 { margin: 1.2em 0 0.5em; color: var(--blue); font-size: 1rem; }
-.card-accent-2 h4 { color: #48668b; }
 .axis-motto { font-style: italic; color: var(--ink); }
 .axis { display: flex; flex-direction: column; }
 .axis-head { margin: -24px -24px 20px; padding: 18px 0 14px; background: var(--tint); display: flex; justify-content: center; }
-.card-accent-2 .axis-head { background: #e9f1f1; }
 .axis h3 { font-size: 1.45rem; color: var(--blue); }
-.card-accent-2 h3 { color: #3d5f86; }
 .tool-chips { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .tool-chips li { background: var(--tint); color: var(--blue); border: 1px solid var(--rose-mid); border-radius: 999px; padding: 5px 12px 5px 9px; display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; }
 .tool-chips svg { flex: none; }
-.axis-head img { height: 120px; width: auto; border-radius: 12px; box-shadow: 0 2px 8px rgba(31, 45, 61, 0.12); }
+.axis-head img { height: 120px; width: auto; border-radius: 12px; border: 5px solid #ffffff; box-shadow: 0 0 0 1px var(--blue-light), 0 3px 10px rgba(31, 45, 61, 0.12); box-sizing: content-box; }
 
 .check-list { list-style: none; margin: 0 0 1em; padding: 0; }
 .check-list li { position: relative; padding-left: 1.6em; margin-bottom: 6px; }
@@ -211,7 +207,6 @@ figcaption, .note, .gallery-caption { font-size: 0.875rem; color: var(--muted); 
   content: ""; position: absolute; left: 0.15em; top: 0.35em; width: 0.45em; height: 0.8em;
   border: solid var(--blue); border-width: 0 0.17em 0.17em 0; transform: rotate(45deg);
 }
-.card-accent-2 .check-list li::before { border-color: var(--blue-mid); }
 
 /* Workbook */
 .workbook {
@@ -237,11 +232,6 @@ figcaption, .note, .gallery-caption { font-size: 0.875rem; color: var(--muted); 
 @media (min-width: 860px) { .workbook { grid-template-columns: 1fr 1fr; padding: 32px 36px; gap: 40px; } }
 
 .facts { font-weight: 700; color: var(--blue-mid); letter-spacing: 0.02em; margin-top: -0.4em; }
-.timebar { display: flex; gap: 4px; margin: 4px 0 18px; }
-.tb { display: block; padding: 6px 8px; border-radius: 6px; color: var(--white); font-size: 0.8rem; font-weight: 700; white-space: nowrap; overflow: hidden; }
-.tb-1 { flex: 10; background: var(--blue-mid); }
-.tb-2 { flex: 30; background: var(--blue); }
-.tb-3 { flex: 5; min-width: 48px; background: var(--blue-mid); }
 .step-icon { display: block; width: 56px; height: 56px; border-radius: 50%; background: var(--tint); display: grid; place-items: center; margin-bottom: 12px; }
 .step-motto { font-style: italic; color: var(--ink) !important; margin-bottom: 0.5em !important; }
 .step p + p { margin-top: 0.4em; }
